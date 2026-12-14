@@ -1,4 +1,4 @@
-/* World Pokémon Card Atlas: a simple card design for each entry (no card pictures: the real card art belongs to its owners). */
+/* World Pokémon Card Atlas: a simple card design for each entry, shown where a card image is missing. */
 (function () {
   "use strict";
   const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));

@@ -17,7 +17,7 @@
   $("#bhero").style.setProperty("--c", K[2]);
   $("#bkick").textContent = K[1] + " " + K[3]; $("#btitle").textContent = T.n; $("#blead").textContent = LEADS[kind] || "";
   $("#ktabs").innerHTML = Object.entries(KINDS).filter(([k, v]) => v[3] === K[3] && EDU_TYPES[k]).map(([k, v]) => `<a href="browse.html?kind=${k}" class="${k === kind ? "on" : ""}">${v[1]} ${esc(EDU_TYPES[k].n)} <small>${EDU_TYPES[k].count.toLocaleString("en")}</small></a>`).join("");
-  $("#bnote").innerHTML = `Every English ${esc(T.n.toLowerCase())} entry from the open <a href="https://github.com/PokemonTCG/pokemon-tcg-data" target="_blank" rel="noopener">Pokémon TCG Data</a> project. Click any card for its facts and links to the official card database, Bulbapedia and price guides. No card pictures are shown, because the card art belongs to its owners; each card is a simple design made for this site.`;
+  $("#bnote").innerHTML = `Every English ${esc(T.n.toLowerCase())} entry from the open <a href="https://github.com/PokemonTCG/pokemon-tcg-data" target="_blank" rel="noopener">Pokémon TCG Data</a> project. Click any card for its facts and links to the official card database, Bulbapedia and price guides. Card images © Nintendo / Creatures / GAME FREAK / The Pokémon Company, shown for identification.`;
   // navigation: breadcrumb, every group (opens its first list), and an A to Z filter
   const firstOf = g => Object.keys(KINDS).find(k => KINDS[k][3] === g && EDU_TYPES[k]);
   $("#crumb").innerHTML = `<a href="index.html">Home</a><span>›</span><a href="index.html#g-${K[3]}">${esc((MA.GNAME || {})[K[3]] || K[3])}</a><span>›</span><b>${esc(T.n)}</b>`;
